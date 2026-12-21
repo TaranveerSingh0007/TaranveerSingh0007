@@ -7,10 +7,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF3030&center=true&vCenter=true&width=650&lines=C%2B%2B+Developer+in+Progress;Future+Full-Stack+Developer;Learning+DSA+%26+Problem+Solving;Turning+Ideas+Into+Code" alt="Typing SVG" />
 
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/taranveersingh0007)
-[![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=ff3030&label=PROFILE+VIEWS)](https://github.com/YOUR_GITHUB_USERNAME)
 
 </div>
 
@@ -29,8 +25,7 @@
 <!-- ===================== FOOTER ===================== -->
 
 <div align="center">
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,c,c++,mongodb&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,c,cpp,mongodb&theme=dark"/>
 </p>
 
 
