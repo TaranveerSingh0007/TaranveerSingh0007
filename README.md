@@ -12,9 +12,6 @@
 
  
 <!-- ===================== GITHUB STATS ===================== -->
-
-## <img src="https://img.shields.io/badge/-GITHUB%20STATS-ff3030?style=flat-square"/>
-
 <div align="center">
 
 <br/>
