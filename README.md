@@ -26,7 +26,7 @@
 </p>
 
 
-### <span style="color:#ff3030">"THE CODE IS NEVER FINISHED."</span>
+<span style="color:#ff3030">"THE CODE IS NEVER FINISHED."</span>
 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2020,50:400000,100:000000&height=120&section=footer"/>
