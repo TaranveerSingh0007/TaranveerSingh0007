@@ -20,30 +20,7 @@
 
 ## <img src="https://img.shields.io/badge/-ABOUT%20ME-ff3030?style=flat-square"/> 
 
-```cpp
-#include <iostream>
-using namespace std;
 
-int main() {
-
-    string name = "Taranveer Singh";
-    string role = "Aspiring Full-Stack Developer";
-    string currentlyLearning = "C++ & DSA";
-    string goal = "Build. Learn. Create. Repeat.";
-
-    cout << "Welcome to my GitHub!" << endl;
-
-    return 0;
-}
-```
-
-- 🎓 Engineering student pursuing Computer Science.
-- 💻 Currently learning **C++ and Data Structures & Algorithms**.
-- 🚀 Working towards becoming a **Full-Stack Developer**.
-- 🧠 Interested in software development and problem solving.
-- 🎯 Goal: Build real-world projects and become a better developer every day.
-
----
 
 <!-- ===================== TECH STACK ===================== -->
 
@@ -73,31 +50,6 @@ int main() {
 
 ## <img src="https://img.shields.io/badge/-TERMINAL-ff3030?style=flat-square"/>
 
-```bash
-┌──(taranveer㉿github)-[~]
-└─$ whoami
-
-Taranveer Singh
-
-┌──(taranveer㉿github)-[~]
-└─$ current_status
-
-Learning C++
-Exploring DSA
-Building my developer journey
-
-┌──(taranveer㉿github)-[~]
-└─$ future_goal
-
-Full-Stack Developer
-
-┌──(taranveer㉿github)-[~]
-└─$ motto
-
-"Code. Break. Fix. Repeat."
-```
-
----
 
 <!-- ===================== GITHUB STATS ===================== -->
 
@@ -105,13 +57,9 @@ Full-Stack Developer
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark&bg_color=000000&title_color=ff3030&icon_color=ff3030&text_color=ffffff&border_color=ff3030&hide_border=false"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=dark&bg_color=000000&title_color=ff3030&text_color=ffffff&border_color=ff3030"/>
-
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=dark&background=000000&ring=ff3030&fire=ff3030&currStreakLabel=ff3030&border=ff3030"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=taranveersingh0007&theme=dark&background=000000&ring=ff3030&fire=ff3030&currStreakLabel=ff3030&border=ff3030"/>
 
 </div>
 
@@ -127,25 +75,6 @@ Full-Stack Developer
 
 </div>
 
----
-
-<!--
-</div>
-
----
-
-<!-- ===================== GOALS ===================== -->
-
-## <img src="https://img.shields.io/badge/-CURRENT%20GOALS-ff3030?style=flat-square"/>
-
-- [x] Start learning C++
-- [x] Explore Object-Oriented Programming
-- [ ] Master Data Structures & Algorithms
-- [ ] Learn HTML, CSS & JavaScript
-- [ ] Build Full-Stack projects
-- [ ] Become a professional Software Developer
-
----
 
 <!-- ===================== FOOTER ===================== -->
 
